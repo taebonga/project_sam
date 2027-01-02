@@ -1,5 +1,6 @@
 {
   "server_url": "projectsam27.duckdns.org",
+  "patch_server_url": "projectsam27.duckdns.org",
   "patch_version": "1.0.0",
   "maintenance": false
 }
